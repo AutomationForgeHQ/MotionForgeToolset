@@ -8,6 +8,11 @@ not for the commit log.
 Headings are `## <x.y.z> — <date>`. Use `Added` / `Changed` / `Fixed` / `Compatibility` /
 `Known issues`, only the ones that apply.
 
+## 0.3.2 — 2026-12-01
+
+### Compatibility
+- Rebuilt for MotionForge 0.4.2, whose take history changed. Needs MotionForge 0.4.2; the tools and their output are unchanged.
+
 ## 0.3.1 — 2026-10-04
 
 ### Changed
